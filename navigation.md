@@ -81,6 +81,7 @@
 - [Guest Orbs](/docs/deploy-and-configure/guest-orbs)
 - [Endpoints & Engines](/docs/deploy-and-configure/endpoints)
 - [Orb LAN Tester](/docs/deploy-and-configure/orb-lan-tester)
+- [Embed the Web Test](/docs/deploy-and-configure/embed-web-test)
 
 ## [Integrations](/docs/integrations)
 
