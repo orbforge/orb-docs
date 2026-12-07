@@ -1,11 +1,11 @@
 ---
-title: Embed the Orb Web Test
-shortTitle: Embed Web Test
-metaDescription: Embed the Orb web test in an iframe on your own website, with automatic resizing and correctly placed popups.
+title: Embed Orb Custom on your website
+shortTitle: Embed Orb Custom
+metaDescription: Embed the Orb Custom web test in an iframe on your own website, with automatic resizing and correctly placed popups.
 section: Deploy & Configure
 ---
 
-# Embed the Orb Web Test
+# Embed Orb Custom
 
 You can embed your customized Orb web test on your own website with an `iframe`. Visitors run the test without leaving your site.
 
